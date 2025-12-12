@@ -1,0 +1,77 @@
+
+Docs:       https://doc.termux.com
+Community:  https://community.termux.com
+
+Working with packages:
+ - Search:  pkg search <query>
+ - Install: pkg install <package>
+ - Upgrade: pkg upgrade
+
+~ $ # Update Termux packages
+pkg update -y
+pkg upgrade -y
+
+# Install Python and Git
+pkg install python git -y
+
+# Install pip (Python package manager)
+python -m ensurepip
+
+# Upgrade pip
+pip install --upgrade pip# Create a folder for your~ $ # Update Termux packages                       pkg update -y
+pkg upgrade -y
+
+# Install Python and Git
+pkg install python git -y
+                                                   # Install pip (Python package manager)             python -m ensurepip                                
+# Upgrade pip
+pip install --upgrade pip# Create a folder for your~ $ # Update Termux packages
+pkg update -y
+pkg upgrade -y
+
+# Install Python and Git
+pkg install python git -y
+                                                   # Install pip (Python package manager)             python -m ensurepip
+
+# Upgrade pip
+pip install --upgrade pip# Create a folder for your project
+mkdir cbcrms
+cd cbcrms# Create virtual environment
+python -m venv venv
+
+# Activate virtual environment
+source venv/bin/activatepip install django djangorestframework pillow pandas openpyxl import-export weasyprint xhtml2pdf# Create Django project
+django-admin startproject cbcrms .
+
+# Create the CBC app
+python manage.py startapp cbccbcrms/
+├─ manage.py
+├─ cbcrms/
+│  ├─ __init__.py
+│  ├─ settings.py
+│  ├─ urls.py
+│  └─ wsgi.py
+└─ cbc/
+   ├─ __init__.py
+   ├─ admin.py
+   ├─ apps.py
+   ├─ models.py
+   ├─ views.py
+   └─ ...
+Hit:1 https://termux.net stable InRelease
+All packages are up to date.
+Hit:1 https://termux.net stable InRelease
+All packages are up to date.
+Summary:
+  Upgrading: 0, Installing: 0, Removing: 0, Not Upgrading: 0
+python is already the newest version (3.12.12).
+git is already the newest version (2.51.0).
+Summary:
+  Upgrading: 0, Installing: 0, Removing: 0, Not Upgrading: 0
+Looking in links: /data/data/com.termux/files/usr/tmp/tmprhs534nb
+Requirement already satisfied: pip in /data/data/com.termux/files/usr/lib/python3.12/site-packages (25.3)
+ERROR: Invalid requirement: 'pip#': Expected end or semicolon (after name and no valid version specifier)
+    pip#
+       ^
+mkdir: cannot create directory ‘cbcrms’: File exists
+bash: cd: too many arguments
